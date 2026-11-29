@@ -217,3 +217,7 @@ the raw observation and document the inference separately.
 ### SAM-AMI31-METADATA-001
 
 The English editor metadata CPU probe executes the pinned native encoder and decoder with a synthetic line source. A literal less-than sign round-trips through doubling. The tested interior tab survives encoding and truncates the token during reading. Strong for these bounded primitives. The probe stops before final output formatting. [Addresses and reproduction](../docs/research/ami31-native-research.md)
+
+### SAM-AMI31-SDW-UNDO-001
+
+**Native behavior, confirmed for the tested invoice.** Source ORACLE-AMI31-SDW-UNDO is a controlled three-save comparison in English Ami Pro 3.1 under Windows 3.11 QEMU. Deleting the selected SDW frame removes its directory row and leaves both indexed BMP blocks intact. Undo before saving restores the SDW row and both of its blocks byte for byte. The guest display and its SAM outputs come from one experiment. Other object types, frame operations and internal undo dispatch remain open. See the [procedure and counts](../docs/research/ami31-native-research.md#embedded-drawing-deletion-and-undo).

@@ -287,3 +287,5 @@ and should promote claims through [`evidence.md`](evidence.md), not by editing t
 table without provenance.
 
 For English 3.1 metadata lines the native string helpers double a literal less-than sign. An interior tab can terminate the token when reading. This observation is scoped to the tested metadata path. See [SAM-AMI31-METADATA-001](evidence.md#sam-ami31-metadata-001).
+
+In a controlled 3.1 save, deleting an SDW frame removed its indexed object while preserving the other indexed object. Undo before saving restored the original SDW ID and both indexed blocks. The enclosing SAM differed from the baseline. See [SAM-AMI31-SDW-UNDO-001](evidence.md#sam-ami31-sdw-undo-001).
