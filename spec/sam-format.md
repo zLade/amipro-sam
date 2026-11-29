@@ -291,3 +291,5 @@ For English 3.1 metadata lines the native string helpers double a literal less-t
 In a controlled 3.1 save, deleting an SDW frame removed its indexed object while preserving the other indexed object. Undo before saving restored the original SDW ID and both indexed blocks. The enclosing SAM differed from the baseline. See [SAM-AMI31-SDW-UNDO-001](evidence.md#sam-ami31-sdw-undo-001).
 
 English Ami Pro 3.1 can reverse the serialized order of consecutive top-level frame records across an open/save cycle. Two invoice frames carrying mask 00080000h exchanged places on the first round trip and returned to their original order on the next. See [SAM-AMI31-FRAME-ORDER-001](evidence.md#sam-ami31-frame-order-001).
+
+Two anchored invoice tables placed in overlapping columns retained their paint order across a native 3.1 open/save cycle. The body anchor ordinals changed with the serialized records and still referenced table 7 followed by table 1. Frame 1 remained visible at competing pixels. See [SAM-AMI31-TABLE-OVERLAP-001](evidence.md#sam-ami31-table-overlap-001).

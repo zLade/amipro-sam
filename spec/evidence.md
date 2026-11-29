@@ -225,3 +225,7 @@ The English editor metadata CPU probe executes the pinned native encoder and dec
 ### SAM-AMI31-FRAME-ORDER-001
 
 **Native behavior, confirmed for the five top-level invoice frames.** A controlled QEMU round trip and a second open/save cycle show alternating serialized order for the two frames carrying mask 00080000h. The associated native trace locates list-head insertion in the loader and forward traversal in the writer. Save As after Delete/Undo of a different frame produced the same order as a simple Save As. Traces and saves are observations of the same editor. Visual stacking and other editors remain open. See the [native experiment](../docs/research/ami31-native-research.md#why-invoice-frames-1-and-7-change-order).
+
+### SAM-AMI31-TABLE-OVERLAP-001
+
+**Native screen rendering, confirmed for the overlap fixture.** QEMU screen controls, live table paint visits and native saves show frame 1 in front of frame 7 at discriminating pixels before and after the serialized table order reverses. The anchor ordinals change while the referenced IDs in story order stay 7,1. All observations come from one English Ami Pro 3.1 environment. See the [experiment and scope](../docs/research/ami31-native-research.md#foreground-of-two-overlapping-anchored-tables).

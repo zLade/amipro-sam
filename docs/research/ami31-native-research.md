@@ -70,3 +70,18 @@ On load, the five top-level frame records pass through AMIPRO.EXE 000C:085E (rea
 On both saves the traversal at 003A:3BA0 visits three list heads in order: DS:234C (empty), DS:2348 (three frames), DS:234A (two frames). It calls the single-frame writer 003A:2A0F at 3BFC and follows frame+51 at 3C05. The relative order of the last two therefore changes at load time and is emitted by forward traversal. This experiment concerns serialized records; visual stacking was not measured.
 
 The REA SHA-256 for the 60-byte live insertion sample was f07b4190bba604cdce639b064b08fcfcb5e6f053542ada756c01062ff27db157. Run tools/research/ami31/frame_order.py with the pinned editor, opening trace, simple-save and post-Undo save traces (QEMU exec,nochain), the 60-byte insertion and 144-byte writer entry samples, then the baseline, simple, post-Undo and reopened simple-save outputs.
+
+### Foreground of two overlapping anchored tables
+
+In the dedicated English 3.1 guest, a private invoice derivative retains the two original table records, contents, IDs and anchor types. Use two columns whose horizontal extents overlap (1077..9700 and 1450..10828). Put table 7 in the first column, then an ordinary paragraph with a hard column break, then table 1. Both table rectangles start at Y=720. Setting equal frame Y coordinates alone in the original single-column flow did not create the overlap.
+
+| Native observation | Input | First save, reopened | Second save |
+|---|---|---|---|
+| Relative table record order | 1, 7 | 7, 1 | 1, 7 |
+| Body anchor ordinals | 1, 0 | 0, 1 | 1, 0 |
+| Table IDs reached by the anchors | 7, 1 | 7, 1 | 7, 1 |
+| Table paint visits on full window redraw | 7, 1 | 7, 1 | unmeasured |
+
+AMIPRO.EXE 007E:196F calls the table drawing routine 007F:0000. At 007F:0016 it loads the frame pointer into SI, and at 007F:0019 reads the table handle at DS:[SI+4F]. QEMU execution breakpoints at 0019 on two window redraws identified the frames by their flag words, field +49 and rectangles. The visits were (7424, [1077,720,9700,2052]) then (0, [1450,720,10828,10754]) both times. The table handles at +4F changed from 1,0 to 0,1. The 64-byte live routine entry sampled with REA had SHA-256 a697fd21a9ce28ed14ce4deb46dc5096d6da6369f2d170cdbc39d474a4edfe27.
+
+Three display controls used the same two-column layout and ordinary break paragraph, replacing the first table anchor, the second, or both with plain marker text. Compare the half-open screen crop (218,108)..(539,185) in RGB at 640x480. At 394 positions the frame-1-only, frame-7-only and neither-table controls had three distinct colors. Every such position matched frame 1 in the combined rendering. All 24717 pixels of the crop remained identical after reopening. Frame 1 paints over frame 7 where their marks compete; some frame 7 content remains visible elsewhere. This experiment covers screen rendering of these anchored tables in overlapping columns. Floating-frame stacking and printing require their own controls. The opt-in checker is tools/research/ami31/table_overlap.py.
