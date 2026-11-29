@@ -99,3 +99,16 @@ The private fixture ZFPAIR retains two top-level, unanchored graphics from the i
 QEMU exec,nochain traced the menu commands in AMIPRO.EXE. Bring to Front enters 004A:0BAD and calls the unlink helper 004A:02B2 at 0C1B on the list headed at DS:2348. At 0C53 it calls 004A:0347 with mode 1. With this pair the insertion loop passes the other frame, sets its +51 link to the selected handle at 0472 and terminates the selected frame's link with FFFF at 0483. Send to Back enters 004A:0E50, unlinks at 0ECC, and calls the same insertion routine at 0F1B with mode 2. At 0496 it installs the selected handle as the new head and at 04BF it links the former head after it. The mode-specific comparisons run at 0423 and 0432. These observations concern two floating frames on the same page and list.
 
 REA fingerprinted the 32-byte guest-memory entry samples as b17228fc6810cd2dc328f140cb788dff24a61e87a01e02db61bc2b481757b66e (front) and af20ac7ffb5902900624d111200aa78cd101ebbcb30e2ccc047c4bccea4bf4f9 (back). In the half-open screen crop (134,157)..(192,177), the isolated SDW has black strokes at 247 pixels where the isolated BMP has another color. All 247 switched to black in front and back to the BMP color behind. Each crop was byte-identical to its corresponding reopened crop. Both primary asset blocks were preserved. The SDW companion grew from 1746 to 1818 bytes on the first save and matched between the two saved states. Run tools/research/ami31/floating_order.py with the pinned editor, private capture directory and private SAM directory.
+
+### Undo after a floating-frame stacking command
+
+Open each of the previous two saved states independently in the English 3.1 guest. Select INVOICE at its exposed edge. On a fresh open, Edit > Undo was disabled immediately after Bring to Front and after Send to Back. Dismiss the menu and press Ctrl+Z before saving. Compare the same screen crop as in the foreground experiment at command completion, after the shortcut, and after closing and reopening the saved result.
+
+| Starting foreground | Command on INVOICE | Foreground at all three checks | Saved frame IDs |
+|---|---|---|---|
+| BMP 9 | Bring to Front | SDW 6 | 9, 6 |
+| SDW 6 | Send to Back | BMP 9 | 6, 9 |
+
+Repeat with a lowercase x typed in the body before selecting the frame. Edit > Undo stayed enabled after either command. Invoking it removed the x and kept the new stacking order. A separately saved control with the x and Bring to Front, omitting Undo, retained the x. The two post-Undo bodies matched their empty-body controls. Thus each command left the prior typing action available to Undo and contributed no separately undoable stacking step in this test.
+
+The command traces reached 004A:0BAD and 004A:0E50, respectively. The two enabled Undo traces reached 003D:1FB8, whose call at 1FCA enters 003D:1DD7. Dispatch masks the record code with 7F at 1A40. Slot 02 selects 003D:1AD6; the near call at 1AD8 invokes 003D:0178 for the typing edit in both runs. Neither fresh-document shortcut trace contained the Undo command entry. REA fingerprinted the eight live bytes at 003D:1AD6 as 2e48c181375a081cd06ae76d17906f3d471a42450b60d46536baa348e635c073. Run tools/research/ami31/floating_undo.py with the pinned editor, private capture directory and private SAM directory. This experiment concerns one selected floating frame on screen.
