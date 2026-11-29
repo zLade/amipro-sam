@@ -44,3 +44,19 @@ In the dedicated Windows 3.11 guest, select the drawing in E31.SAM, delete it, a
 | List-head restoration | The executed block at 003D:0EA7 reads the former head (DS:2348 on this path). At 003D:0EAC it writes the old head to frame+51, and at 003D:0EB2 writes the restored handle to the list head. It jumps to 003D:0F15, later records the inverse code 0D via 003D:0F43, and returns to 003D:1B28. |
 
 The selected drawing visibly returned. The subsequent native save retained both indexed blocks of SDW 6 and both of BMP 9 byte for byte. The trace identifies a frame-list replay routine on this path. It does not establish that the routine decodes drawing data or that the alternative insertion-after-predecessor path ran. To repeat the checks, pass the editor, deletion and Undo logs, their two entry memory samples, and the baseline and restored SAM files to tools/research/ami31/frame_replay.py in that order.
+
+### Restoring the regions caption after its predecessor
+
+In the English 3.1 invoice, select the caption between the logo and the INVOICE title (frame 10). Trace Delete and Edit > Undo separately with QEMU exec,nochain. The caption disappeared and returned with selection handles. Save the restored document. Independently reopen the baseline, delete the same caption, and save the deletion control.
+
+| Save | Frame IDs in serialized order |
+|---|---|
+| Baseline | 6, 10, 9, 1, 7 |
+| Delete | 6, 9, 7, 1 |
+| Delete then Undo | 6, 10, 9, 7, 1 |
+
+Delete entered 004A:0634 and reached the journal and removal paths at 004A:07A0 and 004A:0803. Undo entered 003D:0E1A via 003D:1B25. In segment 003D the observed block sequence EA1, EB6, EE0, EBD, EE6, EEE, EF9, F15 shows a non-sentinel predecessor and a match at the first list node. The block at 0EF9 reads the predecessor's former successor at +51. At 0F01 the frame's +51 receives that successor. At 0F07 the predecessor's +51 receives the restored frame handle. The 23 bytes from 0EF9 up to the next far call matched the loaded memory sample. REA identified the 256-byte sample at 003D:0E1A by the same SHA-256 as in the INVOICE experiment.
+
+The saved neighborhood identifies frame 6 (INVOICE) before frame 10 and frame 9 after it. The indexed blocks for objects 6 and 9 are byte-identical in all three saves. Frames 1 and 7 appear in the opposite order to the baseline in both outputs. This comparison establishes the restored caption's local order. The guest handles themselves were not recorded as SAM IDs.
+
+Run tools/research/ami31/frame_predecessor.py with the editor, the Delete and Undo logs, the two 256-byte entry samples and the three SAM files in table order.
