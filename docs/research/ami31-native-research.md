@@ -60,3 +60,13 @@ Delete entered 004A:0634 and reached the journal and removal paths at 004A:07A0 
 The saved neighborhood identifies frame 6 (INVOICE) before frame 10 and frame 9 after it. The indexed blocks for objects 6 and 9 are byte-identical in all three saves. Frames 1 and 7 appear in the opposite order to the baseline in both outputs. This comparison establishes the restored caption's local order. The guest handles themselves were not recorded as SAM IDs.
 
 Run tools/research/ami31/frame_predecessor.py with the editor, the Delete and Undo logs, the two 256-byte entry samples and the three SAM files in table order.
+
+### Why invoice frames 1 and 7 change order
+
+Three native Save As outputs were compared. Opening the original invoice baseline (6, 10, 9, 1, 7) and immediately saving gave 6, 10, 9, 7, 1. An independent open of the same baseline, Delete and Edit > Undo on caption 10, then Save As gave the same sequence. Closing both documents, reopening the simple save and saving again gave 6, 10, 9, 1, 7. The two indexed assets and their companion blocks remained byte-identical throughout.
+
+On load, the five top-level frame records pass through AMIPRO.EXE 000C:085E (reader 000C:1A7D), then 000C:08D0 calls 004A:0347 to insert the frame. The last two records have flags 00180084h and 001800C4h. Both take the branch selected by bit 08h of frame byte +04 (serialized mask 00080000h). Starting at 004A:0365, the routine reads the current list head at DS:234A, writes it to the incoming frame's +51 at 0368, and installs the incoming handle as the head at 036B. Reading 1 then 7 therefore produces a chain starting with 7 then 1. The other three records take the branch at 0372.
+
+On both saves the traversal at 003A:3BA0 visits three list heads in order: DS:234C (empty), DS:2348 (three frames), DS:234A (two frames). It calls the single-frame writer 003A:2A0F at 3BFC and follows frame+51 at 3C05. The relative order of the last two therefore changes at load time and is emitted by forward traversal. This experiment concerns serialized records; visual stacking was not measured.
+
+The REA SHA-256 for the 60-byte live insertion sample was f07b4190bba604cdce639b064b08fcfcb5e6f053542ada756c01062ff27db157. Run tools/research/ami31/frame_order.py with the pinned editor, opening trace, simple-save and post-Undo save traces (QEMU exec,nochain), the 60-byte insertion and 144-byte writer entry samples, then the baseline, simple, post-Undo and reopened simple-save outputs.

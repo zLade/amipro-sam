@@ -221,3 +221,7 @@ The English editor metadata CPU probe executes the pinned native encoder and dec
 ### SAM-AMI31-SDW-UNDO-001
 
 **Native behavior, confirmed for the tested invoice.** Source ORACLE-AMI31-SDW-UNDO is a controlled three-save comparison in English Ami Pro 3.1 under Windows 3.11 QEMU. Deleting the selected SDW frame removes its directory row and leaves both indexed BMP blocks intact. Undo before saving restores the SDW row and both of its blocks byte for byte. The guest display and its SAM outputs come from one experiment. Other object types, frame operations and internal undo dispatch remain open. See the [procedure and counts](../docs/research/ami31-native-research.md#embedded-drawing-deletion-and-undo).
+
+### SAM-AMI31-FRAME-ORDER-001
+
+**Native behavior, confirmed for the five top-level invoice frames.** A controlled QEMU round trip and a second open/save cycle show alternating serialized order for the two frames carrying mask 00080000h. The associated native trace locates list-head insertion in the loader and forward traversal in the writer. Save As after Delete/Undo of a different frame produced the same order as a simple Save As. Traces and saves are observations of the same editor. Visual stacking and other editors remain open. See the [native experiment](../docs/research/ami31-native-research.md#why-invoice-frames-1-and-7-change-order).

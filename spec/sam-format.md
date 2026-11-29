@@ -289,3 +289,5 @@ table without provenance.
 For English 3.1 metadata lines the native string helpers double a literal less-than sign. An interior tab can terminate the token when reading. This observation is scoped to the tested metadata path. See [SAM-AMI31-METADATA-001](evidence.md#sam-ami31-metadata-001).
 
 In a controlled 3.1 save, deleting an SDW frame removed its indexed object while preserving the other indexed object. Undo before saving restored the original SDW ID and both indexed blocks. The enclosing SAM differed from the baseline. See [SAM-AMI31-SDW-UNDO-001](evidence.md#sam-ami31-sdw-undo-001).
+
+English Ami Pro 3.1 can reverse the serialized order of consecutive top-level frame records across an open/save cycle. Two invoice frames carrying mask 00080000h exchanged places on the first round trip and returned to their original order on the next. See [SAM-AMI31-FRAME-ORDER-001](evidence.md#sam-ami31-frame-order-001).
