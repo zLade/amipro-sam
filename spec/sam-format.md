@@ -232,6 +232,11 @@ The strongest current mappings are (`SAM-TABLE-001`):
 | `[h]` | indexed row metric fields | Row index/metric structure exists | strong shape; individual labels mixed tentative/open |
 | `[w]` | indexed column metric fields | Column index/metric structure exists | strong shape; individual labels mixed tentative/open |
 
+One native Ami Pro 3.1 Save As preserved both nine-field `[tbl]` definitions
+from a shipped sample, including the two trailing fields. See
+[`SAM-TABLE-SAVE-001`](evidence.md#claim-ledger) for scope and provenance.
+The meanings of the trailing fields remain open.
+
 Bounds checking, duplicate policy, inferred recovery, and malformed-input handling are
 reader safety policy rather than format evidence. Header-row flags, general merge
 orientation, border/shading/protection/formula labels, cached-value precedence, and
