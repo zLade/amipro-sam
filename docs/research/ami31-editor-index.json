@@ -1,0 +1,1364 @@
+{
+  "edition": "English 3.1",
+  "modules": {
+    "AMIMACRO.DLL": "9669f2eae676ec2601928817c6f77eadf439071ffd9972a8955716526d751488",
+    "AMIMEM.DLL": "0a6b2dda623f051df8b57a80560965bf12445ceabb21e8e9efaa5236f1b936b0",
+    "AMIPRO.EXE": "555506d1558d61579d5c6fee8bf5fa9d960aa05a20a5d171240ac2e0ea73cbbd",
+    "AMIPROUI.DLL": "4378e439aff955fb8a7dbd3a22ba041ff4cbbfce23b20fbe1a069b9374bc7a35",
+    "ASCII.FLT": "acb46d2a09633694f25d1d64b8dcab7f1b9badab3db0f2c0423bb664a3465f48"
+  },
+  "entries": [
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0007:180E",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "2877c0ecb747bb97fb401e8b685269341cbe4de959da5b894817067017c06343"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "000B:024E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d690c8df2653dc952f4defb058497c67906bb264ab35d4e658f98f46573db5bd"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "000C:00B2",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1793d6e2495f381d01e4d5852e7dccd02895426ae3f74a0ab8aa7a9891b0cba2"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:0050",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f9b3a98ba91e03dc166b78bffdd1a93664be5e39362945b60367fbd2f4250608"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:0232",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d4ac0db4bd7117ca93b25c0f62a48e67aa0639b75e2fb930091c126a9f70ab06"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:0B12",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "dfac09a35e8ee11d66f47f2c653ec851b9d2d5d78cd562c7dceef59097b4bdf3"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:0B22",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "716fa323c6c2cc4b261d38f91bce410366f58995722805c859d01461a70a1cbd"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:1352",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "7099890cea65599facb69cab45dedbe269c4d74bff5d59330acb95cedb445762"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0010:13F8",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ab936eec6f42b8c48313e9e72e60679da3a108d7d513eb691999e26f4808173d"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0170",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "b9d476849642e947e8c5d555ec8f4ef95a32eef44077e4b872a9ad3fa6711662"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:01F4",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "a97919970d7b68a5e3b6a3fe99b157f3aacc81efd9c299a0d6f8da33b99132a4"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0284",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "be96bcbde12d9396f153bcdf3d0170c4da628a9b046b8a6deee637d78a88c4d3"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0338",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9ef18c3339d2ef913e79d234ee941f3c9b41cc0faa6fe4c8e905c6f5f7db3f3c"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:03E6",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "b146c447b7d106aca5f70cee58d85c23351000b1b9d7ff3465b0044111ffba4b"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0B9A",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f8d5fe8f8fe870e08ca3876cecdce34f7fb1113ff12c772aa00e588c042fc829"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0D30",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "53881c90ed116f422082c7685111e23717992323fe4e2ee95be31c2388fb24b6"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:0EFC",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "d637631f41c556a72f9dd9f2010460c3cae427fc7077ce5677c4f666d57a0de6"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:1118",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "5259cdd87c188c145d17afc5805f554ba01f1188d550473ab69d34883ae5ab7c"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0011:12F6",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "63e7fff660cf078a737ed798ddaeb6e10f062f946cae12b4778d1b8860171da6"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0013:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "fd509d98e98e773dcc828efc174c3e6e8f556b30d4de18708a69b6d6658c0c0e"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0013:0086",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "05915cf9e08440a2f8180436ad8a446373caa3b5a0a31bc76fb301371a4ad848"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0013:00D2",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "81a7fcf970069101cca721cc2fb0d8037ff250e6858b4444f7d7a94a935940ff"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0013:0120",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "b19da51bf9591a36d08be8a8ee396f74b81e33c93e531d810553b1c94e1b62e2"
+    },
+    {
+      "module": "AMIMACRO.DLL",
+      "entry": "0013:0E7C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "96df53f732afd59657400c31060c3f665ac51d2af0913e66b66da182a66db0c9"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:0794",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "50bc8f316c30b724afd1119a85da50749549f9c25d043ca0528398f045d78d24"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:0BB6",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "625bcd10f09a73492e5ad044e3aff2ba0f0b0a1ae714e24433520a1717c1431a"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:0C54",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "a25b9c964dcdb39e3c460dbfa9d6c4a9e83515774e32866e333894491fbfc110"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:0E3A",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "b9d476849642e947e8c5d555ec8f4ef95a32eef44077e4b872a9ad3fa6711662"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:0EEC",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "3216c6cea6153fbe349cc5504b2397dfdabc1c3b8041b0bf8f8bad21c9a6a31a"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:1114",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "9d3969bbe0eb49f4acc24ca3a10b887bbf2eb1a83953750d66d060b76b486012"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:1320",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "a7f668e4da8fbc6f016ed0ee53e0f2f3d9065d14294734fbc6bf1762d201db34"
+    },
+    {
+      "module": "AMIMEM.DLL",
+      "entry": "0003:180C",
+      "identification": "identical_file",
+      "entry_prefix_sha256": "2798e4ab5ffaead936448ddbdf60ef1971c9894f39a44b2bf79f0214f520e1cf"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0002:0337",
+      "identification": "entry_and_multiple_calls_with_exceptions",
+      "entry_prefix_sha256": "6d7ee151fc6c105f4019da0f1fdc0316ed6b77fed8a5952785f4ad9d62bf7a67"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:08D1",
+      "identification": "named_export",
+      "entry_prefix_sha256": "48338777dd25cd1c170c1936c8e4c63a6c2f8885a1a9766274979bd6407ab58b"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:0C08",
+      "identification": "incoming_call",
+      "entry_prefix_sha256": "7b5afd4c63fb57edf3f0621a5e30776edfb2eaee44f5af170ea706e16f5fbbc8"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:0D68",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a59b9fe8abe11e86052f61034bcd80952356f76253fa01341324d25dc7d5fca0"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:0EAC",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9ed138d87f9ed1a3fd11bbd3c7ed62bfad2972b758dc16c6c007a3439466dd2a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:0F3E",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "f1e09b395c4604213430814d0eb02ca07bfbedfa187343ee06af151043af8466"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:0F5D",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a8377d96aed1b4a7e815e5d21f94dea1459f5922d471682ab839645f42ddd746"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0003:103A",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "6dc0774fe9ef0fb6e01b9985ffe4f6eeeff04453dd51f0ddd1454a7f15757655"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0005:147C",
+      "identification": "incoming_call",
+      "entry_prefix_sha256": "e4970bead90ace61200f6d3a4d6903ab48216480baecaee27c78b2138d9dd587"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0005:1C46",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "0f0debf7a89d7395236f3611f59baa96d87344d56f6aea5584150ad798f39efc"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0005:2763",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3452fe3974fca40244a88ef0775ad1d7982c00069be270e70bf6e34df95fc6cb"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0006:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9b6fc74bc94c1fc2ebde820de212ae233876cae58051a36c2a5fd153d7ee866e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0006:0184",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "0cd60af5dac44f6a5e6c0d956f573310af8a16a85a2fd36d9958b296a68bef60"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0006:08DF",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "969ba52fc64514993f093933a917fef812c34e3f5d31b10bf1b64a714f83bf6d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0009:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d760f7896475188ac11a5a4efa2351552d3552354b68d07f7d256c0966c0c151"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0009:0212",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "57cb68fe2b3c4b21e9cc328c2e614aeb6c97a62f20410e677f5621df93d7fd3c"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000A:0000",
+      "identification": "named_export",
+      "entry_prefix_sha256": "bedb4eae29adb1d1fe3e62d88165eda6f38ac65fae8ffb86512c53e292b81257"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000A:058E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "02c5db6d808b25c3dc1949c1b1cd177f1538b11df25031079773ed30cb5c3268"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000B:034A",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "77d03e8d1c1de3df38047d6db7e5cc646b65efe9925efad49ec1634a3ab6b333"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000C:330B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "e81138fabc435d962f7bbc1a31472a1024ea3ed4a90d118ea7f3af148b7ee3de"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000C:345E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ddca2811daca5ca749f86d46fb93517cfa4ac773b0d1f0d9d00cd96b76380618"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000E:0E52",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "67373279951f95de35dff4c82bc1f4350f9b68f7e8536e1516c18498723e9f27"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000E:141E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "b1f954b0e11cb8181746dd5857413dce5465407a55c162a8347fd8e259892274"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "2afb75822fcf515531a05b995a91708d1e75867df4ecade556a131625f3609c4"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:0172",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "796c886b39dabc66c878415d63e739534b63a9a2d8266ed980b92956fc38e187"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:01C4",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "bd7f54df05bf0c6a5572673bc0a27fdd7e4c51fa2d57fd138ee2a35c10159d22"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:03AC",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a49e9b8c59deba40fa80cf3615156ea2402097fa17bb5f9add76afa2d93d9c86"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:04D9",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "49612dd8adb1c602e20162b545913a28969bb5c71259866ac5b7711bbdc3e0d6"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:059E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "e6e89b740b87643645716bd233fb7f91a3de033f41f3ea34a9868abafcb0923e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:0851",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "82f586ad05173a436c0402415914c7b95fe4fe61fad26db68e39cbae031ddb9b"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:093F",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a2460f41472cacda89e13109f345d8f345ef27ee36e309ed03ac5cbea6bc6eb3"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:0A06",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3fff2e5e194022bb88227d955230540c5c311c5823a6d0874e4146b0c2744e97"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:1416",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "117944394fad161d302fb6bdd96218c2c4d3dead3fb2611e5bce19ba115db6c3"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:1CCC",
+      "identification": "incoming_call",
+      "entry_prefix_sha256": "89c2d3f723f71bd53a06ddd24b24b057f44117921d5d8122fcd8b432b018b1f4"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:2B84",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "dd13415d83f5471830cc944fd289e3aa2eba5d18f62a90f20c9caf06418b8eda"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:2C8C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "43881eabdffdd03ee8e83719f03a1f5a3c6f75a1d85d6d79856d5953fc341b2e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:2E03",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "983fc5a8868c1d9166c8bf7c4039950a5ce5e89759e02878781d4089c42f853b"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:303C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c790190a4f98599dbaed977757eecde8920a5002f4ce38bfeb78b6ab17b6d90a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:309C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "94765ffd229c490ab5eb768263495df117a9f374809df0fd05096ac24d93b4a9"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:3208",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3abc6b518af00ade3fde67b8e0e84ded7004f2bbb753081a451fc154739fb64a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:3470",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "5d24843e39c40d227dfbef860f32c3e9842f5a9ff27a38751a393063820e2775"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:39FF",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "2430f95d9d5f904484661ab47f6009cfe3d97aeebb061ab3ade48f13cc850969"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:3CAF",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f10354946c264755a70d327c0399f3732db576736d2276067d89a32637b455a7"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:420C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d11aa2ceb53538bd18b9f63f823ddf90fca2f157e83cbb4c013d637ad7bdf865"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:443E",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "2fc5cb804592c2894f25dac48ee93f52652f7fc2c83b1e7daed493e4ef37c082"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "000F:45E9",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f0d9a9f99a79e9e2bf3aaa959e023f9e2dd0eb2a2fbcd391979565f728145cea"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0017:01DC",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "39ef9dfc0af995482623d7b51988b2306073e5d90ec3ec485f31840f3ffcf342"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0018:04EC",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c55b7f40d5ca0f9ee2f93402b6e3e979d4c2a66031d33858ece409f8df48ef96"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0018:061A",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9245febb9fbd595a5c9941459b9cb462aa973c53a12eec7a0e03fca757481529"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "001A:2742",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "09606e8ec0f637086336b8e4c2bc1fec7a88e22e4e2a1ebfae999d6430a4751a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "001A:2799",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ce4cc4b26c69bc27b66bae3bf6ccf41ba6e458055d47d0437d54250dea0c5553"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "001A:2B47",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f17141a67c0267c937da7d0402e3952bbb963e2a2a50f9e1b73f48b575b58b12"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "001A:2B98",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ae7545f316eec6ad63fcb6e4a9b8be8c9b80775810ad55961d4531060346dbe4"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "001D:35E6",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "19993dc23aed45d2e48ceb29f66be50a2654f69c4fa5635e01c8170bad10c736"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0024:01B7",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "801aaed40bf64d9eeee89089e73bc4b1ef8fc871887214230ae1dbd3afe8431f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0024:0920",
+      "identification": "incoming_call",
+      "entry_prefix_sha256": "575f1794c57c91ce9a926b5822eee4ece6804f57e7b4c0dfcc2be098bd6498a8"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0024:0E55",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "636607ad62ad9c93127c3bf66748323c81d0a5e1b0b38d8f34e4f0a8167bacb6"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "002E:29BB",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ff69a7215987f916f3dd52f518f580d1ac279b282c90076d4e5e5d038d187612"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "002E:2A32",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "54eb2df7389c980071d7b5e0d4f5643672bf180dfdb0c3355b35f3d06fd09799"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "002E:31E9",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "81a1c354ddf445b2c5713913075273b2a021acddcbd8b778b6ec4ad4c854b312"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0033:0524",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "e7e83518a7bec0b12305ac587bdb2bbe90d36e57005c80b993394b09c26f7dc1"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0035:0EB0",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "fbd8284944ecae28c9fb72734263936d2556341e7af9b79c917113a6f400427a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0035:19D0",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1d88048a13a2b3f7423cb8bf5e5f203d5a94d7a0ca6d7ed8fe42a14721628a9c"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0035:1BF7",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "65ce828d848d85bf565050298940c483cc6bde67d77174330aa146e4298acb18"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0037:1405",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "140b557d89765f894c9f4784e68a6be9db73f8ef777c776a5f4ab13d9229235a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0037:18AE",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "32988c97a0c6f56ad211586fbb1401f4aa09c989da2187f269f00f77ca46ba57"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0039:0037",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "1139463dbee754bd290021c66702077ec36a705e3c0b4e1f7d2e1599d6a0fc36"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003A:0E30",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "51c38e86dc3daf3fa7fa60dcb881ed7e4fc90b8197b74bf900034873fe2bf535"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003A:4155",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9fd389f77085ab0d9569efe4d5ca220125160d39195089092984276e8b339341"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003D:0178",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a4717c500390e71a9c3a0a3b49e568380d12454974e04e295206cc41874507e8"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003D:1634",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d49b6fcf284589ff1ba24c616aa07229a98ef14636c5661ebef8ad9192c79979"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003D:1DD7",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "793150294a901c8edc8d62de855ed9a609c485a2b4b8a31ecf615848ee4600f5"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003E:0044",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a8f4e8761331307ca94fc3e3e3515ca67b14c5a8c8c8593d751f2acf3cea7fd1"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "003E:0D18",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c6257b70b2b226e4f4b602eb58e5d70075f10b6445567b861698c34eed2072c2"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "8858138993e19788ae6520260d6970c5e3ce29c00a85efa9b5820f57084ea662"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:1384",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "dcd39f3e32626a489098f3f312b599df14cdecdb57097e8281f1baf8e5b66e79"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:1489",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "62d898c8a6227d0e109ac02d33a42daa57444655ee90f87567909d8074fad427"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:159C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c3b741318bc616a23a172cfe96b7742672e59abece40b199da6a2f25e857391c"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:162B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3823484e732f4e64435676e20b9436163a5ef3246e24f07c12f5b62784adc01d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:1842",
+      "identification": "incoming_call",
+      "entry_prefix_sha256": "4ccd64655c143e43335459b5606261f666c913c27044c174a3fc05504e6bd103"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0041:1ADB",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "8b4fb6e22f20aa430d4199b04ebccc545fd7ee79e614287e4b571a6b3b4c017a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0047:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "814649f9ce1b3b37cda2d6c722f68444da7de9c607271d7af6015598d34ea33e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:0000",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "1251a4f495087b192794d0fd902ba230d86add8114961f6bb0f835cc41089992"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:0106",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "dd3b0dc6a014cfdb68ce02faac097d8fe04260f0b704cdd43eec9446d4212e1d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:0149",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "58d94fde3df0d8e235da1b596265b8550556b76e987cf58ddca4be34bcda9c9a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:03A7",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1e6346210b8728ff7ed1c64da6bde7edd6f6945d690d9955fd0b00a19b0d8211"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:0420",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f7760d50f6589a18a11bff0b9608525c3278069bc70708bafb63f876fd9d6c0a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:053F",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "4b086d2c050dee5ba7400613d9b07bd11fb7b2e6935efde18e946108be7d6065"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:057A",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "26deac9ba99b4bc1f58fd65e074da53a61db81163c3e3bd3917f1b8a81c9a678"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:074B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "89e114f57ad18560b8f79a4eefc622b68fdf80786d55de69bd5fe7d610ce249d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:1506",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "89988409bf3d0d03e01a5655c7fd682258a35085742a9f9b61cb0204e426857b"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:1F74",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3cf3a7bdde525512c1addb2e0dd199d86b54439294894e8b32ab2f766af51f68"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:2379",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "b591e5baa1185ce43885e8b2f3c9dd5af00a48644e8788e5d5255b3ad0f82968"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0048:2580",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "004a6cbd38836d96cc9099538515effbed1e63f8c95bc442629ef67b28a34199"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:06A5",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "07860d95a8e20cf5c0567c368aa19b5a595fbe7a2d7ecaf4ac627b7d62960d4a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:0909",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "305c8ec7174f80cef35c58dadd4c58f5abb6a5b3466b8291e58f1e0506c94f09"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:0B82",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a3cd1e90d8278cb81d1b06ce32165470f09cfea1dfeb0465a80cda55b9920d59"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:0D4C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3b06d4718d1aeecd229b9fe097eddbc7c4d1740a21a7e5f0c89751ad29a71357"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:0E0D",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ff42c7a1c4242bec3fea746ffe21718dacb917d449670f97be20b16ac96bdcdc"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:0F21",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "889a747fedff3108e46a3c3e80ba0a4cb611e4a2ecd4b3ada701fd38a7b6721f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:10FB",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3404f5e223bcc42c6966d412a2c26e8e6f58b273faff6a5f742fa76d53f2047c"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:1156",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "a4a10775b3194cc50f746900f6c5f39f2da24b8ccf26f5df3058f297ed240ef5"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:15D3",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "fb9e9c2b73f98157e7f96a0f54845e56cbff44a72896b8b95200766861d8c927"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:1A64",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ab651cb9fad63bf51fc75e05d8928c643b67d778b694f5ff14d4061f07cd935d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0049:1DFE",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "6620c898b3d70f0badf11311574bd100af5b50a0877c7cae9342bd60652c2d78"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0058:0059",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "a545c207e819a5570936d65a05f9d2888cfb164fdec05d73bdb887b0626a2886"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0058:029F",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "079944d38bc565a226ef6370feae8113081c74fafdb67db4a50f00604f5348e9"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0058:080C",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "156ef2807a0f3811ff67fd87c60648fdca6bc128278d9cd83ad6977c4c07fb67"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005A:0000",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "bd542df4974e99f32d640db0328b9e711c70340b4260a2557eda1fd04d7591c1"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005B:0A5B",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "5c5333ef3c27899537894e1f2260717e240021c30e42495ad7e7852de9d5d65f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005C:052B",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "3a80d540b21457d7c241e1e31bc807bda01e85aa9e603b29a2f5373b93ce3b33"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005D:067D",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "dddb29394a1407da4acdc5d055c3b4669d03b85da2b79c2be5101e2d67ad9c9f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005D:0BBB",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "cc2ad74e6dee542cdf0f5960e2f0cefc6e937e7fca9b154db3220eaa5f43e6a6"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "005D:0CF9",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d1ce4b7c5133939c5ee99ce158c335331d3564758fd6e92428ad117736fe569a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0061:079B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "68ad7aad474b0c0b2293c0ad6eded4a5fae64377f22488c4b84e7d6c07b3a059"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0062:0B7F",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "9179fc684ec94088ee2eed23895f17bfdffa8656f86dad8714bb9ec29268c6de"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0062:0CAA",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "35965066ad8c223c51f986af344876b5ce5f1a6577ca8830eceb54a6df6ff16b"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0067:1B7F",
+      "identification": "verified_changed_register_result",
+      "entry_prefix_sha256": "d59a16aa418609a3a9248fe681a93cd37c0d5c51d8e7b891e7c101fc9d3ca781"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0067:1B93",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "4b4821bc59fbb7cb21a2444045d88065a9561c47aecf653f0f1249d5c171b206"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0068:00DB",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9cab474ba62ab826e44d1703653455ae362eded825bb65b76f30751008bc027a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0068:0328",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "eb0fb6ba847367b33f53acdd82910d9253d9384e4d0b90d0a3ffcf36d6c7a3c3"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006D:0000",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "99bbd6904bb6c6dcfbdff1eeadcdaca66dd9a21de86476ce8b3ed6d28d87c4fd"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006D:06FE",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1c60ca29b042d4383ea74d6323b17c58c6f27f4f4fd61a9ccd745cd04189213e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006D:188C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f3e2a79390d9353f3dd4583ce18ee3f82a582159059a42895fc95915020a027a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006E:1392",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "bf44a342f5470b8e32d343ef19b17268a199912fe46027f3ece4b4a884495bb3"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006E:1807",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9de852604708132f16ab12adb0cb34cb27e81dbf3a14a7f09c5d94f97515fed5"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "006E:1CA3",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "dc1ab8cc197ab3df3da455edc06792e7997146a7d458263ab1232999305b1efa"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0072:07B1",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "de92a25324af47df745d7b558bfb730f97667c544b7ca92c156297393d94e673"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1d3cc968c50ebda984dfde98ed38ce0cdb6f4dbe66001a5baad968aec1158d59"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:01E1",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d62015f158ca38f9b309635c6ed5509b888d8b6043ca3392e4e89380618478f7"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:0457",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "7465ef46694882ae49231ae62ac7c2200a516958e6069ffa5c6d458f2e095571"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:079F",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c166a6134dad3f79808e8262ddf8a3dadf21ceda4c8277b416762529e1c058e2"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:0940",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "4157914194c42fa9407ec92d911e18f7b8ffac3e2e9392d2becbe2c695621762"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0077:1344",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "9866c4f6a244e54308eda5243b8ddcdedf3caab946295028a9c7bdaa3ff4622f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "007E:2422",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "98e6a3c708c0addd157ee0bc66265d319a714ec142afb2922499311b756c3b6a"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0091:26B5",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1886202c0105a50ca28265ff0d7deed2b58103535bf63e42c4ebf977caafde6c"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0093:07C0",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "22a9cfc52447ec373a3a9208b2c4cdffe9a4577954fe4dbf8e1058995ca416c3"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0093:0D0A",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "f556f674199eb8480e7371c9523ad77a519dd6639f1c768758c6e5675d2d1507"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0099:081F",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "4d879beccfd6b5ba7c8cf4078d6a9017aa6ccbc11ec4456f562cfe5853c96996"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "0099:08F0",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "bd15029c12b33d252796cf9448b6908826b9a3859d3a0f2214c0433209f67d19"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "009A:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "059b70dc076c9f430e067453a8e9e3719628cc1d47681080a5042156cbc6fcdb"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00A1:0000",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "e39565cb04f8b9619fa0370c9d95f536e05c3972c012e03742ac42502e251081"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00A1:057C",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "02a41747cb9b1ea4478140fb9437a23312811219f9bdfb828db1c1bce78e5cc9"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00A1:0898",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "27201bf81c68f3872c98d048284cc549f70a6c6aae6f1579f5300c386c78b776"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00A1:143B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "4c8bac43521a2e52b7319cfd4406c28693c20256d0c44934b457b601773eef69"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B0:04A0",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "2905ab0153c9d50437a808877447e909abdda3ddc46bd0b3e8cb4e17f655c7fc"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:0000",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "aed7077d6c83f80d8207d5d5984ff35033428217569113965dbe6e4ba2e9530e"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:00C6",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "c1c8dffaea9b8b7c45e927dfa11468a6e31c28db8939f8acba94818cb214e272"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:03BC",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "1dabbb91258b13d7175aeac993674ee70490e49a6314bad2ae2512fd09ca7044"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:0522",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "951ae260c491fbe8893922dd3c03ab9962fea1a4f22a5f22b26bf27fb8652436"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:24ED",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "07bf727ba6599f91999814a7e23e7738b4bbf2e216eca337ae32448eb6495f9d"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00B2:261D",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "18b9b548e61c196bd79c79caf478559092b82cc1cf93f92b6412f23bf50bf324"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BA:11DE",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "9ed9a44ce5489f823d60fc7808701bb6f1bf7bb943b57ef9a466379940e85912"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BA:1394",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "1b8b14aa29e7e0ad32e38653a97a07bcdd46b0c345e73aedc1568b40e5bd9831"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BA:17D6",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "80785d2551410d87e075dd814940a7c121fd7d13bfa31f80e69b57ac16fd25e2"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BA:1A93",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "3c2fcc2509e60aa06d0b9e5b22277d388d6b0e211ea9d86fbdefca2698b034b2"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BA:1AB4",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "1a06e522c50475f9178fb38c74ec2fb1e8dc6779c256212dae9ec886bb6786fe"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00BB:0037",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "6383ceec15ae08d40c45e26430d47db9862d95b7354e103eb5a2afd76104fc15"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00C6:02DF",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "d88b5327f0564f8bc3de137be2b1cbfc1ee1874df43f57772fa7429668263ad7"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00C8:0E6B",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "9667c0903e02b115000e19a5b7f08256a230695ec880813ce5391eb44ad42e68"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00C8:1477",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f85171d8db8d2c907f55f6480f4e20f4b71e9ab0a91005a11a2d980cde0f7d43"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00C8:1690",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "15343b208c3decd2cbcf282e363cf4be9a525398ad493bbdf8b4ec06089ecb6f"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00CA:02A0",
+      "identification": "native_command_table",
+      "entry_prefix_sha256": "5fb8bfc0389022773503d69258da112b4da522577d372ec169a47407213db279"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00CD:0523",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "87e3a947856cc473dfc4c458fbd71c226f6ab929536e482317608709f13b9a68"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00CD:0A48",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "f8f828346112b671f3ae2715a5539459574c78c01f9e8d88ae19d990481ff609"
+    },
+    {
+      "module": "AMIPRO.EXE",
+      "entry": "00CD:0A94",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "eaf1de5c940588b84532ae796b6e81df186d28e19e0d5fd223560370d93f1f62"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0002:16A4",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "3db8b50af9d9d8ce32217b03b2d57279a735969686e24ce6c448dab62b2ef68a"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0004:04B2",
+      "identification": "named_export",
+      "entry_prefix_sha256": "bfb1caa97e057f774fdf33483f71d440ce2004046ae8c404758de031eda5b28e"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0004:0580",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "2e077c4ce1770bd3592860c6c7ed7453a57ec131e3d928d229fb412ee533fa5f"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0004:0634",
+      "identification": "unique_exact_listing_body",
+      "entry_prefix_sha256": "b146c447b7d106aca5f70cee58d85c23351000b1b9d7ff3465b0044111ffba4b"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0005:0000",
+      "identification": "named_export",
+      "entry_prefix_sha256": "2088fb1d789eb694112bd843209fc1adbe958e45069a2150a7016aab0fbb903c"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0005:00ED",
+      "identification": "named_export",
+      "entry_prefix_sha256": "8ca5cbc427e01eac3a9cf2c5ae93c0043f7bdfdadcca71cfc89852c76f4defaa"
+    },
+    {
+      "module": "AMIPROUI.DLL",
+      "entry": "0006:0304",
+      "identification": "incoming_call_and_entry_alignment",
+      "entry_prefix_sha256": "ca5a330f7e10aa510c08d073f6702a478684da74e9ceb7b5fc3e58db86d0c53f"
+    },
+    {
+      "module": "ASCII.FLT",
+      "entry": "0001:006D",
+      "identification": "identical_segment_and_stored_relocations",
+      "entry_prefix_sha256": "9953132476f323a4277ed3f0562bac12b71be8ae925a4c5d52d3041b03b1b265"
+    },
+    {
+      "module": "ASCII.FLT",
+      "entry": "0001:046D",
+      "identification": "identical_segment_and_stored_relocations",
+      "entry_prefix_sha256": "74abd7e6d186b947fe869a98fbba5f87ebc05d56f354168e320371268dcd2bfe"
+    }
+  ],
+  "sam_calls": [
+    {
+      "role": "FileOpen",
+      "aligned_entry": "0039:0175",
+      "target_site": "0039:03C2",
+      "resolved_callee": "0009:0212"
+    },
+    {
+      "role": "open orchestration",
+      "aligned_entry": "0009:0212",
+      "target_site": "0009:0561",
+      "resolved_callee": "0009:0000"
+    },
+    {
+      "role": "loader",
+      "aligned_entry": "0009:0000",
+      "target_site": "0009:0086",
+      "resolved_callee": "000C:0000"
+    },
+    {
+      "role": "native loader",
+      "aligned_entry": "000C:0000",
+      "target_site": "000C:004F",
+      "resolved_callee": "000C:017F"
+    },
+    {
+      "role": "stream/header",
+      "aligned_entry": "000C:017F",
+      "target_site": "000C:03A3",
+      "resolved_callee": "000C:0575"
+    },
+    {
+      "role": "parsing wrapper",
+      "aligned_entry": "000C:0575",
+      "target_site": "000C:05CE",
+      "resolved_callee": "000C:06CC"
+    },
+    {
+      "role": "header version",
+      "aligned_entry": "000C:017F",
+      "target_site": "000C:033B",
+      "resolved_callee": "000C:345E"
+    },
+    {
+      "role": "header line",
+      "aligned_entry": "000C:017F",
+      "target_site": "000C:01EA",
+      "resolved_callee": "000C:3383"
+    },
+    {
+      "role": "line before escape decoding",
+      "aligned_entry": "000C:3383",
+      "target_site": "000C:3396",
+      "resolved_callee": "000C:330B"
+    },
+    {
+      "role": "Save",
+      "aligned_entry": "0039:05EA",
+      "target_site": "0039:068C",
+      "resolved_callee": "0037:1C26"
+    },
+    {
+      "role": "SaveAs",
+      "aligned_entry": "0039:06B4",
+      "target_site": "0039:090C",
+      "resolved_callee": "0037:1C26"
+    },
+    {
+      "role": "save wrapper",
+      "aligned_entry": "0037:1C26",
+      "target_site": "0037:1C6E",
+      "resolved_callee": "0037:1CAB"
+    },
+    {
+      "role": "native save",
+      "aligned_entry": "0037:1CAB",
+      "target_site": "0037:21FA",
+      "resolved_callee": "003A:1C7B"
+    },
+    {
+      "role": "version marker",
+      "aligned_entry": "003A:1C7B",
+      "target_site": "003A:1E2B",
+      "resolved_callee": "003A:0BF5"
+    },
+    {
+      "role": "version number",
+      "aligned_entry": "003A:1C7B",
+      "target_site": "003A:1E3D",
+      "resolved_callee": "003A:0CD6"
+    },
+    {
+      "role": "end marker",
+      "aligned_entry": "003A:1C7B",
+      "target_site": "003A:22EF",
+      "resolved_callee": "003A:0BF5"
+    },
+    {
+      "role": "string emission",
+      "aligned_entry": "003A:0BF5",
+      "target_site": "003A:0CBE",
+      "resolved_callee": "003A:0D5B"
+    },
+    {
+      "role": "numeric emission",
+      "aligned_entry": "003A:0CD6",
+      "target_site": "003A:0D00",
+      "resolved_callee": "003A:0D5B"
+    }
+  ]
+}

@@ -213,3 +213,7 @@ the raw observation and document the inference separately.
   of the Python converter.
 - **Claims:** supports `SAM-NATIVE-PRINT-001`; it does not upgrade unrelated layout,
   style, or pagination claims.
+
+### SAM-AMI31-METADATA-001
+
+The English editor metadata CPU probe executes the pinned native encoder and decoder with a synthetic line source. A literal less-than sign round-trips through doubling. The tested interior tab survives encoding and truncates the token during reading. Strong for these bounded primitives. The probe stops before final output formatting. [Addresses and reproduction](../docs/research/ami31-native-research.md)

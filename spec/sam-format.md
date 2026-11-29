@@ -285,3 +285,5 @@ controlled experiments are maintained in
 [`docs/research/executable-format-re.md`](../docs/research/executable-format-re.md#prioritized-open-questions-and-oracle-experiments)
 and should promote claims through [`evidence.md`](evidence.md), not by editing this
 table without provenance.
+
+For English 3.1 metadata lines the native string helpers double a literal less-than sign. An interior tab can terminate the token when reading. This observation is scoped to the tested metadata path. See [SAM-AMI31-METADATA-001](evidence.md#sam-ami31-metadata-001).
