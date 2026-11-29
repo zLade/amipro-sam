@@ -32,3 +32,15 @@ In Windows 3.11 QEMU, open the previously saved invoice in English Ami Pro 3.1. 
 Both blocks of each restored object match the baseline byte for byte. Frame metadata and offsets differ between the baseline and restored saves. Run tools/research/ami31/embedded_undo.py with the pinned AMIPRO.EXE and the three private saves in table order.
 
 The same probe resolves the English NE far call at 000C:21BC to 0035:0EB0. Calls at 002E:32FC, 002E:3379, 002E:53BE, 002E:5657, 003A:11DD, 003A:12F2 and 0061:095C resolve to 0035:19D0. These are static call sites. Runtime attribution of Delete and Undo to individual instructions remains open.
+
+### Traced restoration of the INVOICE frame
+
+In the dedicated Windows 3.11 guest, select the drawing in E31.SAM, delete it, and choose Edit > Undo. Repeat on the restored selection. Capture each action separately using QEMU TCG logging (HMP logfile followed by log exec,nochain, then log none). The complete second pair contained 336571 and 342248 execution records. Read 256 bytes of guest linear memory at each observed segment base plus entry offset using HMP memsave. REA fingerprinted the Undo sample as SHA-256 6002e599c72eee35282a3379990e8f64caf01c93082841ef348d3466a20ed633. The entry prefixes and complete list-head block were also checked against the pinned English editor. Load bases are session-specific.
+
+| Action | Executed path in AMIPRO.EXE (NE segment:offset) |
+|---|---|
+| Delete | 004A:0634 enters the deletion routine. At 004A:07A0 the block pushes journal code 8D, then 004A:07AF calls 003E:0D18. At 004A:0809 it calls 004A:00CC with the frame handle and zero. |
+| Edit > Undo | 003D:1B25 calls 003D:0E1A. The replay reads the saved frame handle at record+06 and predecessor at +08. The executed high-bit branch reaches 003D:0EA1 and takes the FFFF predecessor case. |
+| List-head restoration | The executed block at 003D:0EA7 reads the former head (DS:2348 on this path). At 003D:0EAC it writes the old head to frame+51, and at 003D:0EB2 writes the restored handle to the list head. It jumps to 003D:0F15, later records the inverse code 0D via 003D:0F43, and returns to 003D:1B28. |
+
+The selected drawing visibly returned. The subsequent native save retained both indexed blocks of SDW 6 and both of BMP 9 byte for byte. The trace identifies a frame-list replay routine on this path. It does not establish that the routine decodes drawing data or that the alternative insertion-after-predecessor path ran. To repeat the checks, pass the editor, deletion and Undo logs, their two entry memory samples, and the baseline and restored SAM files to tools/research/ami31/frame_replay.py in that order.
