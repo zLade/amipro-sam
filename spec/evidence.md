@@ -229,3 +229,7 @@ The English editor metadata CPU probe executes the pinned native encoder and dec
 ### SAM-AMI31-TABLE-OVERLAP-001
 
 **Native screen rendering, confirmed for the overlap fixture.** QEMU screen controls, live table paint visits and native saves show frame 1 in front of frame 7 at discriminating pixels before and after the serialized table order reverses. The anchor ordinals change while the referenced IDs in story order stay 7,1. All observations come from one English Ami Pro 3.1 environment. See the [experiment and scope](../docs/research/ami31-native-research.md#foreground-of-two-overlapping-anchored-tables).
+
+### SAM-AMI31-FLOAT-ORDER-001
+
+**Native screen rendering and persistence, confirmed for two overlapping floating graphics.** Menu actions, isolated graphic controls, native saves, reopenings and linked-list traces from one English 3.1 guest show that moving frame 6 in front of or behind frame 9 changes both its serialized position and the visible ink. Both positions survived reopening. Other list types, multi-selection and printing remain open. See the [native experiment](../docs/research/ami31-native-research.md#bring-to-front-and-send-to-back-for-floating-graphics).
